@@ -1,5 +1,15 @@
 [
   {
+    "name": "04-chat-memory-memoryid",
+    "description": "Keep a separate conversation history for each user, identified by a `@MemoryId` parameter.",
+    "url": "https://github.com/josesaid/04-chat-memory-memoryid",
+    "page": "https://josesaid.github.io/04-chat-memory-memoryid/",
+    "language": "Java",
+    "updated": "2026-11-28",
+    "first_seen": "2026-11-28",
+    "new": true
+  },
+  {
     "name": "03-structured-outputs",
     "description": "Get structured data from the model instead of free text: the method returns a Java record.",
     "url": "https://github.com/josesaid/03-structured-outputs",
