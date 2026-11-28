@@ -1,5 +1,15 @@
 [
   {
+    "name": "03-structured-outputs",
+    "description": "Get structured data from the model instead of free text: the method returns a Java record.",
+    "url": "https://github.com/josesaid/03-structured-outputs",
+    "page": "https://josesaid.github.io/03-structured-outputs/",
+    "language": "Java",
+    "updated": "2026-11-28",
+    "first_seen": "2026-11-28",
+    "new": true
+  },
+  {
     "name": "02-ai-services",
     "description": "Declare a Java interface, and LangChain4J generates the implementation that calls Claude.",
     "url": "https://github.com/josesaid/02-ai-services",
