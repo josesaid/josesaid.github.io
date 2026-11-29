@@ -1,5 +1,15 @@
 [
   {
+    "name": "EMPRESA_JOSESAID",
+    "description": "Plataforma EMPRESA_JOSESAID: microservicios de área",
+    "url": "https://github.com/josesaid/EMPRESA_JOSESAID",
+    "page": "https://josesaid.github.io/EMPRESA_JOSESAID/",
+    "language": "HTML",
+    "updated": "2026-11-29",
+    "first_seen": "2026-10-30",
+    "new": false
+  },
+  {
     "name": "04-chat-memory-memoryid",
     "description": "Keep a separate conversation history for each user, identified by a `@MemoryId` parameter.",
     "url": "https://github.com/josesaid/04-chat-memory-memoryid",
@@ -57,16 +67,6 @@
     "language": "Java",
     "updated": "2026-11-24",
     "first_seen": "2026-11-24",
-    "new": false
-  },
-  {
-    "name": "EMPRESA_JOSESAID",
-    "description": "Plataforma EMPRESA_JOSESAID: microservicios de área",
-    "url": "https://github.com/josesaid/EMPRESA_JOSESAID",
-    "page": "https://josesaid.github.io/EMPRESA_JOSESAID/",
-    "language": "HTML",
-    "updated": "2026-11-24",
-    "first_seen": "2026-10-30",
     "new": false
   },
   {
