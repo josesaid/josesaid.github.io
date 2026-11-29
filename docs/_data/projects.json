@@ -57,7 +57,7 @@
     "language": "Java",
     "updated": "2026-11-27",
     "first_seen": "2026-11-26",
-    "new": true
+    "new": false
   },
   {
     "name": "outbox-demo",
