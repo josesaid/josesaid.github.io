@@ -2,7 +2,7 @@
 layout: post
 title: "Stop Writing Glue Code: AI in Java, the Clean Way"
 description: "Project 04-chat-memory-memoryid: source, project page and the Dev.to article."
-tags: [Anthropic, LangChain4j, Chat Memory, AI]
+tags: [Java, Anthropic, LangChain4j, Chat Memory, AI]
 links:
   - url: "https://dev.to/said_olano/stop-writing-glue-code-ai-in-java-the-clean-way-5ceh"
     label: "Read the article on Dev.to"
