@@ -2,6 +2,14 @@
   {
     "title": "Stop Writing Glue Code: AI in Java, the Clean Way",
     "description": "Most AI examples end the same way when they go to production: a single shared conversation starts...",
+    "url": "https://dev.to/said_olano/stop-writing-glue-code-ai-in-java-the-clean-way-j0p",
+    "date": "2026-11-29",
+    "first_seen": "2026-11-28",
+    "new": true
+  },
+  {
+    "title": "Stop Writing Glue Code: AI in Java, the Clean Way",
+    "description": "Most AI examples end the same way when they go to production: a single shared conversation starts...",
     "url": "https://dev.to/said_olano/stop-writing-glue-code-ai-in-java-the-clean-way-pd",
     "date": "2026-11-29",
     "first_seen": "2026-11-28",
@@ -37,7 +45,7 @@
     "url": "https://dev.to/said_olano/structured-outputs-in-java-with-langchain4j-and-claude-records-instead-of-free-text-agp",
     "date": "2026-11-28",
     "first_seen": "2026-11-28",
-    "new": true
+    "new": false
   },
   {
     "title": "Stop Writing Glue Code: AI in Java, the Clean Way",
@@ -787,14 +795,6 @@
     "title": "Own End-to-End Delivery, Quality, and Team Health: The Senior Engineering Manager's Blueprint",
     "description": "Master accountability as a Senior Engineering Manager by owning delivery, quality, and team health simultaneously with proven frameworks and practices.",
     "url": "https://dev.to/said_olano/own-end-to-end-delivery-quality-and-team-health-the-senior-engineering-managers-blueprint-12ke",
-    "date": "2026-09-18",
-    "first_seen": "2026-09-18",
-    "new": false
-  },
-  {
-    "title": "Support for Contract Negotiations and Price Definition: A Strategic Framework",
-    "description": "Comprehensive guide to contract negotiation strategies, pricing models, and vendor management covering leverage assessment, requirements definition, negotiation tactics, and building sustainable partnerships.",
-    "url": "https://dev.to/said_olano/support-for-contract-negotiations-and-price-definition-a-strategic-framework-4hgg",
     "date": "2026-09-18",
     "first_seen": "2026-09-18",
     "new": false
