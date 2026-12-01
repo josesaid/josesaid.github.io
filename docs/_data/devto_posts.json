@@ -1,11 +1,51 @@
 [
   {
+    "title": "🔄 Process Improvement for Java Teams: Finding and Fixing the Constraints That Slow Delivery",
+    "description": "Process Improvement for Java Teams: Finding and Fixing the Constraints That Slow...",
+    "url": "https://dev.to/said_olano/process-improvement-for-java-teams-finding-and-fixing-the-constraints-that-slow-delivery-572h",
+    "date": "2026-11-29",
+    "first_seen": "2026-11-30",
+    "new": true
+  },
+  {
+    "title": "📊 Data Analytics with Power BI: From Raw Data to Decisions for Java Teams",
+    "description": "Data Analytics with Power BI: From Raw Data to Decisions for Java Teams   Every engineering...",
+    "url": "https://dev.to/said_olano/data-analytics-with-power-bi-from-raw-data-to-decisions-for-java-teams-49gl",
+    "date": "2026-11-29",
+    "first_seen": "2026-11-30",
+    "new": true
+  },
+  {
+    "title": "📋 Project Management for Java Teams: A Practical Guide from an Engineering Manager",
+    "description": "Project Management for Java Teams: A Practical Guide from an Engineering Manager   Most Java...",
+    "url": "https://dev.to/said_olano/project-management-for-java-teams-a-practical-guide-from-an-engineering-manager-112c",
+    "date": "2026-11-29",
+    "first_seen": "2026-11-30",
+    "new": true
+  },
+  {
+    "title": "Stop Writing Glue Code: AI in Java, the Clean Way",
+    "description": "Most AI examples end the same way when they go to production: a single shared conversation starts...",
+    "url": "https://dev.to/said_olano/stop-writing-glue-code-ai-in-java-the-clean-way-5ceh",
+    "date": "2026-11-29",
+    "first_seen": "2026-11-30",
+    "new": true
+  },
+  {
+    "title": "Stop Writing Glue Code: AI in Java, the Clean Way",
+    "description": "Most AI examples end the same way when they go to production: a single shared conversation starts...",
+    "url": "https://dev.to/said_olano/stop-writing-glue-code-ai-in-java-the-clean-way-4nii",
+    "date": "2026-11-29",
+    "first_seen": "2026-11-30",
+    "new": true
+  },
+  {
     "title": "Stop Writing Glue Code: AI in Java, the Clean Way",
     "description": "Most AI examples end the same way when they go to production: a single shared conversation starts...",
     "url": "https://dev.to/said_olano/stop-writing-glue-code-ai-in-java-the-clean-way-j0p",
     "date": "2026-11-29",
     "first_seen": "2026-11-28",
-    "new": true
+    "new": false
   },
   {
     "title": "Stop Writing Glue Code: AI in Java, the Clean Way",
@@ -13,7 +53,7 @@
     "url": "https://dev.to/said_olano/stop-writing-glue-code-ai-in-java-the-clean-way-pd",
     "date": "2026-11-29",
     "first_seen": "2026-11-28",
-    "new": true
+    "new": false
   },
   {
     "title": "Stop Writing Glue Code: AI in Java, the Clean Way",
@@ -21,7 +61,7 @@
     "url": "https://dev.to/said_olano/stop-writing-glue-code-ai-in-java-the-clean-way-1pck",
     "date": "2026-11-29",
     "first_seen": "2026-11-28",
-    "new": true
+    "new": false
   },
   {
     "title": "Stop Writing Glue Code: AI in Java, the Clean Way",
@@ -29,7 +69,7 @@
     "url": "https://dev.to/said_olano/stop-writing-glue-code-ai-in-java-the-clean-way-17c6",
     "date": "2026-11-29",
     "first_seen": "2026-11-28",
-    "new": true
+    "new": false
   },
   {
     "title": "Chat Memory per User in Java with LangChain4j and Claude: Using @MemoryId",
@@ -37,7 +77,7 @@
     "url": "https://dev.to/said_olano/chat-memory-per-user-in-java-with-langchain4j-and-claude-using-memoryid-137p",
     "date": "2026-11-28",
     "first_seen": "2026-11-28",
-    "new": true
+    "new": false
   },
   {
     "title": "Structured Outputs in Java with LangChain4j and Claude: Records Instead of Free Text",
@@ -757,46 +797,6 @@
     "url": "https://dev.to/said_olano/digitalocean-as-a-cloud-provider-a-complete-analysis-of-advantages-and-disadvantages-2pj",
     "date": "2026-09-26",
     "first_seen": "2026-09-26",
-    "new": false
-  },
-  {
-    "title": "Linux Swap Memory: A Complete Guide to Virtual Memory Management",
-    "description": "Master Linux Swap configuration, monitoring, and best practices. Learn when to use swap, how it impacts performance, and advanced tuning techniques for production systems.",
-    "url": "https://dev.to/said_olano/linux-swap-memory-a-complete-guide-to-virtual-memory-management-49bj",
-    "date": "2026-09-26",
-    "first_seen": "2026-09-26",
-    "new": false
-  },
-  {
-    "title": "GWT: Google Web Toolkit for Rich Interfaces — Building Sophisticated Web Applications in Java",
-    "description": "GWT: Google Web Toolkit for Rich Interfaces — Building Sophisticated Web Applications in...",
-    "url": "https://dev.to/said_olano/gwt-google-web-toolkit-for-rich-interfaces-building-sophisticated-web-applications-in-java-gb6",
-    "date": "2026-09-23",
-    "first_seen": "2026-09-23",
-    "new": false
-  },
-  {
-    "title": "Spring Boot 3.0 Native Images with GraalVM: Revolutionizing Java Performance",
-    "description": "Complete guide to building native images with Spring Boot 3.0 and GraalVM for production deployments with performance benchmarks.",
-    "url": "https://dev.to/said_olano/spring-boot-30-native-images-with-graalvm-revolutionizing-java-performance-2h55",
-    "date": "2026-09-19",
-    "first_seen": "2026-09-19",
-    "new": false
-  },
-  {
-    "title": "Digital Ocean in the Usage of Microservices: A Complete Guide",
-    "description": "Comprehensive guide to deploying and managing microservices on Digital Ocean using DOKS, App Platform, and managed databases with Spring Boot examples.",
-    "url": "https://dev.to/said_olano/digital-ocean-in-the-usage-of-microservices-a-complete-guide-a69",
-    "date": "2026-09-19",
-    "first_seen": "2026-09-19",
-    "new": false
-  },
-  {
-    "title": "Own End-to-End Delivery, Quality, and Team Health: The Senior Engineering Manager's Blueprint",
-    "description": "Master accountability as a Senior Engineering Manager by owning delivery, quality, and team health simultaneously with proven frameworks and practices.",
-    "url": "https://dev.to/said_olano/own-end-to-end-delivery-quality-and-team-health-the-senior-engineering-managers-blueprint-12ke",
-    "date": "2026-09-18",
-    "first_seen": "2026-09-18",
     "new": false
   }
 ]
