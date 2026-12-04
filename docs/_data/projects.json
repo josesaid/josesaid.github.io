@@ -1,5 +1,15 @@
 [
   {
+    "name": "ventas-kafka-spark",
+    "description": "Simulación de una venta entre microservicios por Kafka, con IVA 16% y analítica en Apache Spark (Java 21, Spring Boot, Docker)",
+    "url": "https://github.com/josesaid/ventas-kafka-spark",
+    "page": "https://josesaid.github.io/ventas-kafka-spark/",
+    "language": "Java",
+    "updated": "2026-12-04",
+    "first_seen": "2026-12-04",
+    "new": true
+  },
+  {
     "name": "04-chat-memory-memoryid",
     "description": "Keep a separate conversation history for each user, identified by a `@MemoryId` parameter.",
     "url": "https://github.com/josesaid/04-chat-memory-memoryid",
