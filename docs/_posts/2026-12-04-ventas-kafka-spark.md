@@ -13,11 +13,15 @@ links:
     label: "Sequence diagrams (English)"
   - url: "https://josesaid.github.io/ventas-kafka-spark/diagramas/espa%C3%B1ol/flujo-espa%C3%B1ol.html"
     label: "Diagramas de secuencia (español)"
+  - url: "https://dev.to/said_olano/one-sale-five-microservices-zero-rest-calls-kafka-spark-in-java-21-4l6b"
+    label: "Article on dev.to"
 ---
 
 ventas-kafka-spark simulates one sale from start to finish. Five "microservices" (sales, inventory, order, payment and delivery) are independent classes in a single Spring Boot app, and they only talk through Kafka: each one consumes a topic and publishes the next (`sale.created` → `inventory.reserved` → `order.created` → `payment.processed` → `delivery.scheduled`).
 
 The sample purchase is 2 t-shirts at $50 and one pair of Levi's 502 jeans at $600. Inventory reserves every line or none, payment adds 16% VAT per line ($700.00 + $112.00 = $812.00), and a monitor closes the flow when delivery is scheduled. Afterwards a separate Apache Spark container reads `payment.processed` from the beginning with Structured Streaming (`AvailableNow`) and prints units, subtotal, VAT and total by product.
+
+The full walkthrough is in the dev.to article [One Sale, Five Microservices, Zero REST Calls: Kafka + Spark in Java 21](https://dev.to/said_olano/one-sale-five-microservices-zero-rest-calls-kafka-spark-in-java-21-4l6b).
 
 The sequence diagrams ([English](https://josesaid.github.io/ventas-kafka-spark/diagramas/english/workflow-english.html), [español](https://josesaid.github.io/ventas-kafka-spark/diagramas/espa%C3%B1ol/flujo-espa%C3%B1ol.html)) cover four scenarios:
 
