@@ -1,2 +1,3 @@
 # Anchor ids for project cards: anchor id -> repository name
 LangChain4j: 01-chatmodel-anthropic
+Spark: ventas-kafka-spark
