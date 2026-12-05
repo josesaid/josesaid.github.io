@@ -1,5 +1,13 @@
 [
   {
+    "title": "One Sale, Five Microservices, Zero REST Calls: Kafka + Spark in Java 21",
+    "description": "A sale moves through five Spring Boot services that only talk through Kafka topics, then Apache Spark summarizes the payments by product.",
+    "url": "https://dev.to/said_olano/one-sale-five-microservices-zero-rest-calls-kafka-spark-in-java-21-4l6b",
+    "date": "2026-12-04",
+    "first_seen": "2026-12-05",
+    "new": true
+  },
+  {
     "title": "🔄 Process Improvement for Java Teams: Finding and Fixing the Constraints That Slow Delivery",
     "description": "Process Improvement for Java Teams: Finding and Fixing the Constraints That Slow...",
     "url": "https://dev.to/said_olano/process-improvement-for-java-teams-finding-and-fixing-the-constraints-that-slow-delivery-572h",
@@ -37,7 +45,7 @@
     "url": "https://dev.to/said_olano/stop-writing-glue-code-ai-in-java-the-clean-way-4nii",
     "date": "2026-11-29",
     "first_seen": "2026-11-30",
-    "new": true
+    "new": false
   },
   {
     "title": "Stop Writing Glue Code: AI in Java, the Clean Way",
@@ -789,14 +797,6 @@
     "url": "https://dev.to/said_olano/scrum-agile-framework-implementation-a-comprehensive-guide-4pg3",
     "date": "2026-09-27",
     "first_seen": "2026-09-27",
-    "new": false
-  },
-  {
-    "title": "DigitalOcean as a Cloud Provider: A Complete Analysis of Advantages and Disadvantages",
-    "description": "Comprehensive comparison of DigitalOcean vs AWS, Azure, GCP. Analyze pricing, simplicity, scaling, features, compliance. Determine when to choose DigitalOcean and when to migrate.",
-    "url": "https://dev.to/said_olano/digitalocean-as-a-cloud-provider-a-complete-analysis-of-advantages-and-disadvantages-2pj",
-    "date": "2026-09-26",
-    "first_seen": "2026-09-26",
     "new": false
   }
 ]
