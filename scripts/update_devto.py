@@ -21,10 +21,18 @@ def today():
 def fetch_articles():
     # page=1 is explicit on purpose: dev.to keeps a stale edge-cached copy of the plain
     # per_page=100 URL for hours, which hid newly published articles.
-    url = f"https://dev.to/api/articles?username={USER}&per_page=100&page=1"
+    url = f"https://dev.to/api/articles?username={USER}&per_page=30&page=1"
     req = urllib.request.Request(url, headers={"User-Agent": "portfolio-index-updater"})
     with urllib.request.urlopen(req, timeout=30) as resp:
         return json.load(resp)
+
+
+def local_date(published_at):
+    """Publication day in America/Mexico_City, not the UTC day of the timestamp."""
+    if not published_at:
+        return ""
+    utc = datetime.fromisoformat(published_at.replace("Z", "+00:00"))
+    return utc.astimezone(LOCAL_TZ).date().isoformat()
 
 
 def load_previous():
@@ -41,7 +49,7 @@ def main():
     items = []
     for a in fetch_articles():
         url = a["url"]
-        published = (a.get("published_at") or "")[:10]
+        published = local_date(a.get("published_at"))
         # First run: treat existing articles as already seen, so only later ones are NEW.
         default = published if first_run and published else now.isoformat()
         first_seen = seen.get(url) or default
@@ -50,7 +58,7 @@ def main():
             "title": a["title"],
             "description": a.get("description") or "",
             "url": url,
-            "date": (a.get("published_at") or "")[:10],
+            "date": local_date(a.get("published_at")),
             "first_seen": first_seen,
             "new": False,
         })

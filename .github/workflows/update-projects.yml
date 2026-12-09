@@ -23,11 +23,14 @@ jobs:
       - name: Refresh Dev.to articles
         run: python3 scripts/update_devto.py
 
+      - name: Build merged blog list
+        run: python3 scripts/build_blog_entries.py
+
       - name: Commit if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs/_data/projects.json docs/_data/devto_posts.json
+          git add docs/_data/projects.json docs/_data/devto_posts.json docs/_data/blog_entries.json
           if git diff --cached --quiet; then
             echo "No changes"
           else

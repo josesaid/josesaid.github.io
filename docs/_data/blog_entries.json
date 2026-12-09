@@ -1,0 +1,268 @@
+[
+  {
+    "title": "Key Responsibilities of Tech Leadership",
+    "url": "https://dev.to/said_olano/key-responsibilities-of-tech-leadership-2jn8",
+    "date": "2026-12-08",
+    "external": true,
+    "new": true
+  },
+  {
+    "title": "One Sale, Five Microservices, Zero REST Calls: Kafka + Spark in Java 21",
+    "url": "https://dev.to/said_olano/one-sale-five-microservices-zero-rest-calls-kafka-spark-in-java-21-4l6b",
+    "date": "2026-12-04",
+    "external": true,
+    "new": true
+  },
+  {
+    "title": "🔄 Process Improvement for Java Teams: Finding and Fixing the Constraints That Slow Delivery",
+    "url": "https://dev.to/said_olano/process-improvement-for-java-teams-finding-and-fixing-the-constraints-that-slow-delivery-572h",
+    "date": "2026-11-29",
+    "external": true,
+    "new": true
+  },
+  {
+    "title": "📊 Data Analytics with Power BI: From Raw Data to Decisions for Java Teams",
+    "url": "https://dev.to/said_olano/data-analytics-with-power-bi-from-raw-data-to-decisions-for-java-teams-49gl",
+    "date": "2026-11-29",
+    "external": true,
+    "new": true
+  },
+  {
+    "title": "📋 Project Management for Java Teams: A Practical Guide from an Engineering Manager",
+    "url": "https://dev.to/said_olano/project-management-for-java-teams-a-practical-guide-from-an-engineering-manager-112c",
+    "date": "2026-11-29",
+    "external": true,
+    "new": true
+  },
+  {
+    "title": "Stop Writing Glue Code: AI in Java, the Clean Way",
+    "url": "https://dev.to/said_olano/stop-writing-glue-code-ai-in-java-the-clean-way-5ceh",
+    "date": "2026-11-28",
+    "external": true,
+    "new": false
+  },
+  {
+    "title": "Chat Memory per User in Java with LangChain4j and Claude: Using @MemoryId",
+    "url": "https://dev.to/said_olano/chat-memory-per-user-in-java-with-langchain4j-and-claude-using-memoryid-137p",
+    "date": "2026-11-28",
+    "external": true,
+    "new": false
+  },
+  {
+    "title": "Structured Outputs in Java with LangChain4j and Claude: Records Instead of Free Text",
+    "url": "https://dev.to/said_olano/structured-outputs-in-java-with-langchain4j-and-claude-records-instead-of-free-text-agp",
+    "date": "2026-11-28",
+    "external": true,
+    "new": false
+  },
+  {
+    "title": "Your First LangChain4j Chat: Connecting Java to Anthropic Claude",
+    "url": "https://dev.to/said_olano/your-first-langchain4j-chat-connecting-java-to-anthropic-claude-2gke",
+    "date": "2026-11-27",
+    "external": true,
+    "new": false
+  },
+  {
+    "title": "01-chatmodel-anthropic: your first LangChain4j chat with Claude",
+    "url": "/blog/2026/11/27/01-chatmodel-anthropic/",
+    "date": "2026-11-27",
+    "external": false,
+    "new": false
+  },
+  {
+    "title": "Charge Once, Retry Forever: Idempotency Keys in Spring Boot",
+    "url": "https://dev.to/said_olano/charge-once-retry-forever-idempotency-keys-in-spring-boot-p01",
+    "date": "2026-11-26",
+    "external": true,
+    "new": false
+  },
+  {
+    "title": "🔍 SAST vs DAST: Catching Security Flaws Before and After Deployment",
+    "url": "https://dev.to/said_olano/sast-vs-dast-catching-security-flaws-before-and-after-deployment-2h8o",
+    "date": "2026-11-26",
+    "external": true,
+    "new": false
+  },
+  {
+    "title": "Load Testing Java Applications with Apache JMeter: A Practical Guide",
+    "url": "https://dev.to/said_olano/load-testing-java-applications-with-apache-jmeter-a-practical-guide-54il",
+    "date": "2026-11-25",
+    "external": true,
+    "new": false
+  },
+  {
+    "title": "At-Least-Once Delivery Without Double Charges: The Outbox Pattern in Plain Java",
+    "url": "https://dev.to/said_olano/at-least-once-delivery-without-double-charges-the-outbox-pattern-in-plain-java-3pp8",
+    "date": "2026-11-24",
+    "external": true,
+    "new": false
+  },
+  {
+    "title": "Tool-Based Skill Integration: Giving Your Java Agent an activate_skill Tool",
+    "url": "https://dev.to/said_olano/tool-based-skill-integration-giving-your-java-agent-an-activateskill-tool-ll7",
+    "date": "2026-11-23",
+    "external": true,
+    "new": false
+  },
+  {
+    "title": "Spring AI's Model Layer: One API, Any Provider, Zero Rewrites",
+    "url": "https://dev.to/said_olano/spring-ais-model-layer-one-api-any-provider-zero-rewrites-4oeb",
+    "date": "2026-11-23",
+    "external": true,
+    "new": false
+  },
+  {
+    "title": "Evaluator-Optimizer with Spring AI: One Model Writes, Another Critiques",
+    "url": "https://dev.to/said_olano/evaluator-optimizer-with-spring-ai-one-model-writes-another-critiques-1pj1",
+    "date": "2026-11-23",
+    "external": true,
+    "new": false
+  },
+  {
+    "title": "Prompt Chaining with Spring AI: Four Small Steps Beat One Big Prompt",
+    "url": "https://dev.to/said_olano/prompt-chaining-with-spring-ai-four-small-steps-beat-one-big-prompt-37gg",
+    "date": "2026-11-21",
+    "external": true,
+    "new": false
+  },
+  {
+    "title": "Orchestrator-Workers with Spring AI: Let the Model Decide the Subtasks",
+    "url": "https://dev.to/said_olano/orchestrator-workers-with-spring-ai-let-the-model-decide-the-subtasks-1618",
+    "date": "2026-11-21",
+    "external": true,
+    "new": false
+  },
+  {
+    "title": "Routing Workflow with Spring AI: Classify First, Then Answer",
+    "url": "https://dev.to/said_olano/routing-workflow-with-spring-ai-classify-first-then-answer-4m4b",
+    "date": "2026-11-21",
+    "external": true,
+    "new": false
+  },
+  {
+    "title": "Parallelization Workflow with Spring AI: Fan-Out LLM Calls in Java",
+    "url": "https://dev.to/said_olano/parallelization-workflow-with-spring-ai-fan-out-llm-calls-in-java-43fg",
+    "date": "2026-11-21",
+    "external": true,
+    "new": false
+  },
+  {
+    "title": "Five Spring AI Agentic Patterns Every Java Developer Should Know",
+    "url": "https://dev.to/said_olano/five-spring-ai-agentic-patterns-every-java-developer-should-know-30ak",
+    "date": "2026-11-19",
+    "external": true,
+    "new": false
+  },
+  {
+    "title": "DFM, Tolerance Analysis, DOE, and Form-Fit-Function: From Failure Root Cause to Customer Report (with Java)",
+    "url": "https://dev.to/said_olano/dfm-tolerance-analysis-doe-and-form-fit-function-from-failure-root-cause-to-customer-report-5no",
+    "date": "2026-11-19",
+    "external": true,
+    "new": false
+  },
+  {
+    "title": "Why Daily Logistics KPIs Matter: Productivity, OTIF, Inventory Accuracy, and Operational Issues (with Java)",
+    "url": "https://dev.to/said_olano/why-daily-logistics-kpis-matter-productivity-otif-inventory-accuracy-and-operational-issues-1c4n",
+    "date": "2026-11-19",
+    "external": true,
+    "new": false
+  },
+  {
+    "title": "Customer_SDD: a customer CRUD API built with Spec-Driven Development",
+    "url": "/blog/2026/11/14/Customer_SDD/",
+    "date": "2026-11-14",
+    "external": false,
+    "new": false
+  },
+  {
+    "title": "aws-architecture-diagrams: a catalog of 12 AWS reference architectures",
+    "url": "/blog/2026/11/14/aws-architecture-diagrams/",
+    "date": "2026-11-14",
+    "external": false,
+    "new": false
+  },
+  {
+    "title": "Control Escolar: a school management system with Spring AI and an MCP server",
+    "url": "/blog/2026/11/05/control-escolar-spring-ai-mcp/",
+    "date": "2026-11-05",
+    "external": false,
+    "new": false
+  },
+  {
+    "title": "EMPRESA_JOSESAID: a microservices platform for a company's core operations",
+    "url": "/blog/2026/10/30/EMPRESA_JOSESAID/",
+    "date": "2026-10-30",
+    "external": false,
+    "new": false
+  },
+  {
+    "title": "Spring AI chat service with Google Gemini",
+    "url": "/blog/2026/10/21/api-spring-ai-demo-gemini-v1/",
+    "date": "2026-10-21",
+    "external": false,
+    "new": false
+  },
+  {
+    "title": "Spring AI chat service with OpenAI",
+    "url": "/blog/2026/10/21/api-spring-ai-demo-openai-v1/",
+    "date": "2026-10-21",
+    "external": false,
+    "new": false
+  },
+  {
+    "title": "Prompt engineering for requirements analysis with Spring AI",
+    "url": "/blog/2026/10/21/api-spring-ai-prompt-openai-v1/",
+    "date": "2026-10-21",
+    "external": false,
+    "new": false
+  },
+  {
+    "title": "Semantic search with Spring AI and OpenAI embeddings",
+    "url": "/blog/2026/10/21/api-spring-ai-semantic-search-openai-v1/",
+    "date": "2026-10-21",
+    "external": false,
+    "new": false
+  },
+  {
+    "title": "Semantic search over a PDF with SimpleVectorStore",
+    "url": "/blog/2026/10/21/api-spring-ai-simple-vector-store-openai-v1/",
+    "date": "2026-10-21",
+    "external": false,
+    "new": false
+  },
+  {
+    "title": "Semantic search over PDFs with PostgreSQL and pgvector",
+    "url": "/blog/2026/10/21/api-spring-ai-simple-vector-store-pgvector-openai-v1/",
+    "date": "2026-10-21",
+    "external": false,
+    "new": false
+  },
+  {
+    "title": "scaffold: a Spring Boot generator for ready-to-run microservices",
+    "url": "/blog/2026/10/21/scaffold/",
+    "date": "2026-10-21",
+    "external": false,
+    "new": false
+  },
+  {
+    "title": "shirts-agent: a Spring AI agent that recommends a shirt",
+    "url": "/blog/2026/10/21/shirts-agent/",
+    "date": "2026-10-21",
+    "external": false,
+    "new": false
+  },
+  {
+    "title": "studentsWithMCPServer: an MCP server and a Claude agent over a Spring Boot API",
+    "url": "/blog/2026/10/21/studentsWithMCPServer/",
+    "date": "2026-10-21",
+    "external": false,
+    "new": false
+  },
+  {
+    "title": "taller-spring-security: a course API ready for security",
+    "url": "/blog/2026/10/21/taller-spring-security/",
+    "date": "2026-10-21",
+    "external": false,
+    "new": false
+  }
+]
