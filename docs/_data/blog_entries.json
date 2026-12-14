@@ -1,5 +1,19 @@
 [
   {
+    "title": "Running the RFP Process for Your Customer Accounts: An Engineering Approach",
+    "url": "https://dev.to/said_olano/running-the-rfp-process-for-your-customer-accounts-an-engineering-approach-3j92",
+    "date": "2026-12-11",
+    "external": true,
+    "new": true
+  },
+  {
+    "title": "Designing Management Systems for Cost Reviews, Financial Planning, Wage Administration and Job Evaluation",
+    "url": "https://dev.to/said_olano/designing-management-systems-for-cost-reviews-financial-planning-wage-administration-and-job-1hkf",
+    "date": "2026-12-11",
+    "external": true,
+    "new": true
+  },
+  {
     "title": "Key Responsibilities of Tech Leadership",
     "url": "https://dev.to/said_olano/key-responsibilities-of-tech-leadership-2jn8",
     "date": "2026-12-08",
@@ -25,14 +39,14 @@
     "url": "https://dev.to/said_olano/data-analytics-with-power-bi-from-raw-data-to-decisions-for-java-teams-49gl",
     "date": "2026-11-29",
     "external": true,
-    "new": true
+    "new": false
   },
   {
     "title": "📋 Project Management for Java Teams: A Practical Guide from an Engineering Manager",
     "url": "https://dev.to/said_olano/project-management-for-java-teams-a-practical-guide-from-an-engineering-manager-112c",
     "date": "2026-11-29",
     "external": true,
-    "new": true
+    "new": false
   },
   {
     "title": "Stop Writing Glue Code: AI in Java, the Clean Way",
@@ -149,20 +163,6 @@
   {
     "title": "Five Spring AI Agentic Patterns Every Java Developer Should Know",
     "url": "https://dev.to/said_olano/five-spring-ai-agentic-patterns-every-java-developer-should-know-30ak",
-    "date": "2026-11-19",
-    "external": true,
-    "new": false
-  },
-  {
-    "title": "DFM, Tolerance Analysis, DOE, and Form-Fit-Function: From Failure Root Cause to Customer Report (with Java)",
-    "url": "https://dev.to/said_olano/dfm-tolerance-analysis-doe-and-form-fit-function-from-failure-root-cause-to-customer-report-5no",
-    "date": "2026-11-19",
-    "external": true,
-    "new": false
-  },
-  {
-    "title": "Why Daily Logistics KPIs Matter: Productivity, OTIF, Inventory Accuracy, and Operational Issues (with Java)",
-    "url": "https://dev.to/said_olano/why-daily-logistics-kpis-matter-productivity-otif-inventory-accuracy-and-operational-issues-1c4n",
     "date": "2026-11-19",
     "external": true,
     "new": false

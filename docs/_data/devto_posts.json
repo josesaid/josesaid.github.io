@@ -1,5 +1,21 @@
 [
   {
+    "title": "Running the RFP Process for Your Customer Accounts: An Engineering Approach",
+    "description": "How to own the RFP process for assigned customer accounts with engineering discipline: qualification, requirement traceability, bid/no-bid scoring, evidence-backed answers and reviews.",
+    "url": "https://dev.to/said_olano/running-the-rfp-process-for-your-customer-accounts-an-engineering-approach-3j92",
+    "date": "2026-12-11",
+    "first_seen": "2026-12-13",
+    "new": true
+  },
+  {
+    "title": "Designing Management Systems for Cost Reviews, Financial Planning, Wage Administration and Job Evaluation",
+    "description": "How to design Java and Spring Boot management systems that connect job evaluation, salary administration, financial planning and cost reviews without sharing a fragile database.",
+    "url": "https://dev.to/said_olano/designing-management-systems-for-cost-reviews-financial-planning-wage-administration-and-job-1hkf",
+    "date": "2026-12-11",
+    "first_seen": "2026-12-13",
+    "new": true
+  },
+  {
     "title": "Key Responsibilities of Tech Leadership",
     "description": "Most engineers hear \"tech lead\" or \"engineering manager\" and picture someone who reviews pull...",
     "url": "https://dev.to/said_olano/key-responsibilities-of-tech-leadership-2jn8",
@@ -29,7 +45,7 @@
     "url": "https://dev.to/said_olano/data-analytics-with-power-bi-from-raw-data-to-decisions-for-java-teams-49gl",
     "date": "2026-11-29",
     "first_seen": "2026-11-30",
-    "new": true
+    "new": false
   },
   {
     "title": "📋 Project Management for Java Teams: A Practical Guide from an Engineering Manager",
@@ -37,7 +53,7 @@
     "url": "https://dev.to/said_olano/project-management-for-java-teams-a-practical-guide-from-an-engineering-manager-112c",
     "date": "2026-11-29",
     "first_seen": "2026-11-30",
-    "new": true
+    "new": false
   },
   {
     "title": "Stop Writing Glue Code: AI in Java, the Clean Way",
@@ -219,22 +235,6 @@
     "title": "Five Spring AI Agentic Patterns Every Java Developer Should Know",
     "description": "Router, RAG, Chain of Thought, Supervisor, and Guardrails & Validation: five agentic patterns for building reliable AI systems with Spring AI.",
     "url": "https://dev.to/said_olano/five-spring-ai-agentic-patterns-every-java-developer-should-know-30ak",
-    "date": "2026-11-19",
-    "first_seen": "2026-11-19",
-    "new": false
-  },
-  {
-    "title": "DFM, Tolerance Analysis, DOE, and Form-Fit-Function: From Failure Root Cause to Customer Report (with Java)",
-    "description": "How to combine DFM, tolerance stack-up, Design of Experiments and form-fit-function to find failure root causes and report them to customers, with a Java toolkit.",
-    "url": "https://dev.to/said_olano/dfm-tolerance-analysis-doe-and-form-fit-function-from-failure-root-cause-to-customer-report-5no",
-    "date": "2026-11-19",
-    "first_seen": "2026-11-19",
-    "new": false
-  },
-  {
-    "title": "Why Daily Logistics KPIs Matter: Productivity, OTIF, Inventory Accuracy, and Operational Issues (with Java)",
-    "description": "How to define and follow up on logistics KPIs every day, and how to compute productivity, OTIF, inventory accuracy and issue metrics from events in Java.",
-    "url": "https://dev.to/said_olano/why-daily-logistics-kpis-matter-productivity-otif-inventory-accuracy-and-operational-issues-1c4n",
     "date": "2026-11-19",
     "first_seen": "2026-11-19",
     "new": false
