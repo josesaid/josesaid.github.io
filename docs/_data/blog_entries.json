@@ -1,5 +1,12 @@
 [
   {
+    "title": "Python, SQL and PySpark for Large-Scale Data: Lessons from Pipelines That Keep Working",
+    "url": "https://dev.to/said_olano/python-sql-and-pyspark-for-large-scale-data-lessons-from-pipelines-that-keep-working-4i30",
+    "date": "2026-12-15",
+    "external": true,
+    "new": true
+  },
+  {
     "title": "Running the RFP Process for Your Customer Accounts: An Engineering Approach",
     "url": "https://dev.to/said_olano/running-the-rfp-process-for-your-customer-accounts-an-engineering-approach-3j92",
     "date": "2026-12-11",
@@ -32,7 +39,7 @@
     "url": "https://dev.to/said_olano/process-improvement-for-java-teams-finding-and-fixing-the-constraints-that-slow-delivery-572h",
     "date": "2026-11-29",
     "external": true,
-    "new": true
+    "new": false
   },
   {
     "title": "📊 Data Analytics with Power BI: From Raw Data to Decisions for Java Teams",
@@ -157,13 +164,6 @@
     "title": "Parallelization Workflow with Spring AI: Fan-Out LLM Calls in Java",
     "url": "https://dev.to/said_olano/parallelization-workflow-with-spring-ai-fan-out-llm-calls-in-java-43fg",
     "date": "2026-11-21",
-    "external": true,
-    "new": false
-  },
-  {
-    "title": "Five Spring AI Agentic Patterns Every Java Developer Should Know",
-    "url": "https://dev.to/said_olano/five-spring-ai-agentic-patterns-every-java-developer-should-know-30ak",
-    "date": "2026-11-19",
     "external": true,
     "new": false
   },
