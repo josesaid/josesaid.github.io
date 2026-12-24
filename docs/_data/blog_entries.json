@@ -1,5 +1,12 @@
 [
   {
+    "title": "🏗️ The Entire Life Cycle of Automation Projects: From Concept to Production",
+    "url": "https://dev.to/said_olano/the-entire-life-cycle-of-automation-projects-from-concept-to-production-5050",
+    "date": "2026-12-24",
+    "external": true,
+    "new": true
+  },
+  {
     "title": "Python, SQL and PySpark for Large-Scale Data: Lessons from Pipelines That Keep Working",
     "url": "https://dev.to/said_olano/python-sql-and-pyspark-for-large-scale-data-lessons-from-pipelines-that-keep-working-4i30",
     "date": "2026-12-15",
@@ -32,7 +39,7 @@
     "url": "https://dev.to/said_olano/one-sale-five-microservices-zero-rest-calls-kafka-spark-in-java-21-4l6b",
     "date": "2026-12-04",
     "external": true,
-    "new": true
+    "new": false
   },
   {
     "title": "🔄 Process Improvement for Java Teams: Finding and Fixing the Constraints That Slow Delivery",
@@ -156,13 +163,6 @@
   {
     "title": "Routing Workflow with Spring AI: Classify First, Then Answer",
     "url": "https://dev.to/said_olano/routing-workflow-with-spring-ai-classify-first-then-answer-4m4b",
-    "date": "2026-11-21",
-    "external": true,
-    "new": false
-  },
-  {
-    "title": "Parallelization Workflow with Spring AI: Fan-Out LLM Calls in Java",
-    "url": "https://dev.to/said_olano/parallelization-workflow-with-spring-ai-fan-out-llm-calls-in-java-43fg",
     "date": "2026-11-21",
     "external": true,
     "new": false

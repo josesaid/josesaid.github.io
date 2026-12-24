@@ -1,5 +1,13 @@
 [
   {
+    "title": "🏗️ The Entire Life Cycle of Automation Projects: From Concept to Production",
+    "description": "A practical walk through every stage of an automation project: concept, feasibility, fabrication, testing, and production, with Java examples.",
+    "url": "https://dev.to/said_olano/the-entire-life-cycle-of-automation-projects-from-concept-to-production-5050",
+    "date": "2026-12-24",
+    "first_seen": "2026-12-24",
+    "new": true
+  },
+  {
     "title": "Python, SQL and PySpark for Large-Scale Data: Lessons from Pipelines That Keep Working",
     "description": "Working with data at scale changes what \"good code\" means. A query that runs in two seconds on a...",
     "url": "https://dev.to/said_olano/python-sql-and-pyspark-for-large-scale-data-lessons-from-pipelines-that-keep-working-4i30",
@@ -37,7 +45,7 @@
     "url": "https://dev.to/said_olano/one-sale-five-microservices-zero-rest-calls-kafka-spark-in-java-21-4l6b",
     "date": "2026-12-04",
     "first_seen": "2026-12-05",
-    "new": true
+    "new": false
   },
   {
     "title": "🔄 Process Improvement for Java Teams: Finding and Fixing the Constraints That Slow Delivery",
@@ -227,14 +235,6 @@
     "title": "Routing Workflow with Spring AI: Classify First, Then Answer",
     "description": "How the Routing Workflow pattern works in Spring AI: a structured LLM classifier, specialized route prompts, failure modes and testing.",
     "url": "https://dev.to/said_olano/routing-workflow-with-spring-ai-classify-first-then-answer-4m4b",
-    "date": "2026-11-21",
-    "first_seen": "2026-11-22",
-    "new": false
-  },
-  {
-    "title": "Parallelization Workflow with Spring AI: Fan-Out LLM Calls in Java",
-    "description": "How the Parallelization Workflow pattern works in Spring AI: sectioning vs voting, ordered results, failures, rate limits and testing.",
-    "url": "https://dev.to/said_olano/parallelization-workflow-with-spring-ai-fan-out-llm-calls-in-java-43fg",
     "date": "2026-11-21",
     "first_seen": "2026-11-22",
     "new": false
